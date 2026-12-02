@@ -477,6 +477,15 @@ section {
     line-height: 1.6;
 }
 
+.news-card-song {
+    margin-top: 0.8rem;
+}
+
+.news-card-song strong {
+    color: #fff;
+    font-weight: 700;
+}
+
 /* Carte entière cliquable */
 .card-link {
     display: block;
